@@ -1,0 +1,201 @@
+qid,gold_parent_id,original_question,reworded_question,word_overlap
+ret-001,mq-0003635-2,What are the symptoms of Lipoic acid synthetase deficiency ?,What are the signs of a lack of this important body helper that makes energy for my cells?,0.0
+ret-002,mq-0000976-3,What are the genetic changes related to thanatophoric dysplasia ?,What are the weird changes in my genes that cause super rare and serious bone growth problems in babies?,0.067
+ret-003,mq-0000573-5,What are the treatments for lactose intolerance ?,What are the ways to fix the problem when my body can't handle milk or dairy products?,0.0
+ret-004,mq-0000008-10,What to do for Hyperthyroidism ?,What can I do to get my thyroid under control?,0.0
+ret-005,mq-0000121-6,How to diagnose Parasites - Cysticercosis ?,What are the signs and symptoms of having tiny worms or critters inside my body that can cause seizures and other weird stuff?,0.0
+ret-006,mq-0001009-2,How many people are affected by uromodulin-associated kidney disease ?,How many people get sick with a kidney problem that's linked to a weird protein in their pee?,0.2
+ret-007,mq-0005201-6,What are the treatments for Punctate palmoplantar keratoderma type I ?,What are the treatments for this weird skin condition that makes my palms and soles all rough and bumpy?,0.071
+ret-008,mq-0006066-1,What are the symptoms of Thompson Baraitser syndrome ?,What are the signs of this rare condition that can cause kids to have trouble talking and understanding what others are saying?,0.0
+ret-009,mq-0000115-2,How many people are affected by benign chronic pemphigus ?,How many people get a weird skin condition that's not life-threatening but still super annoying and makes them look like they have blisters all over their body?,0.083
+ret-010,mq-0003321-2,What are the symptoms of Juvenile Huntington disease ?,What are the signs of this weird brain disorder that affects kids and makes them go crazy as they get older?,0.0
+ret-011,mq-0000469-3,What are the genetic changes related to hereditary neuropathy with liability to pressure palsies ?,What are the weird changes in my DNA that make me more likely to get nerve damage from putting pressure on certain spots?,0.105
+ret-012,mq-0000154-13,What to do for Kidney Dysplasia ?,What can I do to help my kid's abnormal kidneys that didn't form right when they were growing in the womb?,0.0
+ret-013,mq-0000440-6,What are the treatments for Parasites - Zoonotic Hookworm ?,What are the ways to get rid of parasites that can be passed from dogs to humans?,0.1
+ret-014,mq-0000361-5,What are the treatments for familial Mediterranean fever ?,What are the cures for this weird inherited condition that makes my body get all inflamed and painful?,0.0
+ret-015,mq-0000433-1,What is Gorlin syndrome ?,What's this thing called Gorlin syndrome that I keep reading about? Is it some kind of rare skin condition or something worse?,0.154
+ret-016,mq-0004159-1,What is Mucopolysaccharidosis type IIIB ?,What's this weird condition called Mucopolysaccharidosis type IIIB that I keep reading about?,0.333
+ret-017,mq-0004919-2,What are the symptoms of Platelet storage pool deficiency ?,What are the signs of a condition where my blood doesn't clot properly because it's missing the tiny storage containers that help platelets do their job?,0.048
+ret-018,mq-0004191-1,What are the symptoms of Multiple epiphyseal dysplasia 2 ?,What are the signs of a condition that affects the growth plates in my bones and makes them misshapen?,0.0
+ret-019,mq-0000024_8-1,What is Salivary Gland Cancer ?,What's this weird mouth tumor thing called that happens when your spit glands go bad?,0.0
+ret-020,mq-0005709-1,What are the symptoms of Spastic paraplegia 2 ?,What are the signs of really bad muscle stiffness and weakness in my legs?,0.0
+ret-021,mq-0001671-2,What are the symptoms of Cronkhite-Canada disease ?,What are the signs of this rare condition that makes people's hair and nails fall out and causes problems with their gut?,0.0
+ret-022,mq-0000189-6,What are the symptoms of Porphyria ?,"What are the signs of this rare blood disorder that can cause weird skin problems, stomach issues, and even mental health problems?",0.0
+ret-023,mq-0001472-2,What are the symptoms of Congenital adrenal hyperplasia ?,"What are the signs of a rare condition where the adrenal glands don't develop properly from birth, causing hormonal imbalances and other problems?",0.053
+ret-024,mq-0000052-20,What is Parkinson's Disease ?,What's this thing called Parkinson's Disease that makes people shake and move funny?,0.3
+ret-025,mq-0000738-1,What is Birdshot chorioretinopathy ?,What's this weird eye thing called Birdshot chorioretinopathy all about?,0.25
+ret-026,mq-0000244-1,What are the symptoms of Alopecia intellectual disability syndrome 2 ?,What are the signs of this rare condition that causes hair loss and mental disability?,0.077
+ret-027,mq-0004136-1,What is Mosaic trisomy 8 ?,What's this weird thing called Mosaic trisomy 8 that I keep reading about? Is it some kind of rare genetic thing that can cause problems?,0.214
+ret-028,mq-0001029-3,What are the genetic changes related to Warsaw breakage syndrome ?,What are the weird changes in my DNA that cause Warsaw breakage syndrome?,0.444
+ret-029,mq-0000078-3,What are the genetic changes related to ataxia with oculomotor apraxia ?,What are the changes in my genes that can cause me to lose my balance and have trouble moving my eyes?,0.077
+ret-030,mq-0000936-4,Is spinal muscular atrophy with progressive myoclonic epilepsy inherited ?,Is the muscle-wasting disease that also causes jerky muscle movements and gets worse over time passed down from parents to kids?,0.0
+ret-031,mq-0000848-5,What are the treatments for pulmonary alveolar microlithiasis ?,What are the treatments for tiny rock-like things that can build up in the tiny air sacs in your lungs?,0.077
+ret-032,mq-0000994-2,How many people are affected by triple A syndrome ?,"How many people are actually dealing with this rare condition called Allgrove syndrome, also known as triple A syndrome?",0.308
+ret-033,mq-0000440-1,What is Griscelli syndrome ?,"What's this weird condition called Griscelli syndrome that makes kids have super pale skin and hair, and is it super rare or something?",0.143
+ret-034,mq-0000734-4,Is Binswanger's disease inherited ?,Is this brain condition that causes tiny blood vessels to shrink and affect memory and thinking passed down from parents to kids?,0.0
+ret-035,mq-0000012-1,What are the symptoms of Ablepharon macrostomia syndrome ?,What are the signs of this rare condition that makes your eyes and mouth look really weird?,0.0
+ret-036,mq-0001456-1,What is Complex regional pain syndrome ?,"What's this weird condition called ""Complex Regional Pain Syndrome"" that makes people's arms or legs super sensitive and hurt like crazy?",0.235
+ret-037,mq-0000220-4,Who is at risk for What I need to know about Interstitial Cystitis/Painful Bladder Syndrome? ?,What are the warning signs for people who might get a super painful and annoying bladder condition that makes it hard to hold it in?,0.105
+ret-038,mq-0000544-3,What are the genetic changes related to junctional epidermolysis bullosa ?,What are the weird changes in my DNA that cause my skin to be super fragile and blister easily when I get even the slightest bump or scratch?,0.05
+ret-039,mq-0002962-3,Is Hydrocephalus due to congenital stenosis of aqueduct of sylvius inherited ?,Is the brain fluid pressure problem that happens when the tube that connects the brain's fluid chambers is too narrow at birth passed down from parents to kids?,0.0
+ret-040,mq-0000040_1-6,what research (or clinical trials) is being done for Thymoma and Thymic Carcinoma ?,"What studies are going on to help people with a rare tumor in the thymus gland and the more serious, aggressive version of that tumor?",0.0
+ret-041,mq-0006069-1,What is Thoracic outlet syndrome ?,"What's this thing called ""Thoracic outlet syndrome"" that's supposed to be some kind of neck and shoulder problem?",0.273
+ret-042,mq-0004973-1,What are the symptoms of Pontocerebellar hypoplasia type 3 ?,What are the signs of a brain and balance problem that's really bad and can't be fixed?,0.0
+ret-043,mq-0003610-3,"What are the treatments for Limb-girdle muscular dystrophy, type 2C ?",What are the cures or ways to manage the muscle wasting disease that affects the muscles around my hips and legs?,0.0
+ret-044,mq-0001328-1,What are the symptoms of Chronic myeloid leukemia ?,What are the signs of this long-term blood cancer that makes my white blood cells go haywire?,0.0
+ret-045,mq-0003102-1,What are the symptoms of I cell disease ?,What are the signs of this rare genetic disorder that affects the way the body breaks down and uses proteins?,0.0
+ret-046,mq-0004877-2,What are the symptoms of Pili annulati ?,What are the signs of that weird hair condition where the hair looks like it's got a bunch of tiny rings on it?,0.0
+ret-047,mq-0000302-5,What are the treatments for Dowling-Degos disease ?,What are the cures for this weird skin condition that makes me look like I have a bunch of little brown spots all over my body?,0.0
+ret-048,mq-0000099-5,What causes Fecal Incontinence ?,What makes people lose control of their poop?,0.0
+ret-049,mq-0001157-1,"What are the symptoms of Cholestasis, progressive familial intrahepatic 4 ?",What are the signs of a liver disease that runs in families and gets worse over time?,0.0
+ret-050,mq-0005631-2,What are the symptoms of Silicosis ?,What are the signs of lung damage from inhaling tiny particles of dust?,0.0
+ret-051,mq-0000006_7-3,What causes Childhood Central Nervous System Germ Cell Tumors ?,What makes kids get brain tumors from weird growths in their brain?,0.071
+ret-052,mq-0000063-5,What are the treatments for antiphospholipid syndrome ?,What are the cures for a condition where my blood is having trouble clotting and I'm at risk for miscarriages and blood clots?,0.0
+ret-053,mq-0000025_2-8,What are the stages of Pancreatic Neuroendocrine Tumors (Islet Cell Tumors) ?,What are the different levels of pancreatic cancer that starts in the tiny islands where my body makes insulin?,0.062
+ret-054,mq-0000303-3,What are the genetic changes related to Down syndrome ?,What are the weird changes in my DNA that cause Down syndrome?,0.375
+ret-055,mq-0004262-3,What causes Myhre syndrome ?,What makes people get this super rare genetic disorder that affects their bones and makes them super short?,0.0
+ret-056,mq-0001033-1,What is Werner syndrome ?,What's this weird condition called Werner syndrome that makes people look super old and wrinkly way too early?,0.133
+ret-057,mq-0000368-4,Is familial thoracic aortic aneurysm and dissection inherited ?,Is a big bulge in the main artery in your chest that can burst and cause serious problems passed down from parents to kids?,0.0
+ret-058,mq-0000199-14,Who is at risk for ? ?,What kind of people are most likely to get sick with this thing?,0.0
+ret-059,mq-0000400-4,Is Gaucher disease inherited ?,Is this rare condition passed down from parents to kids?,0.0
+ret-060,mq-0000376-5,What are the treatments for fibronectin glomerulopathy ?,What are the treatments for a kidney condition that's caused by a protein problem?,0.111
+ret-061,mq-0000188-1,What is chylomicron retention disease ?,What's this weird condition called chylomicron retention disease all about?,0.375
+ret-062,mq-0006567-2,"What are the symptoms of 2,4-Dienoyl-CoA reductase deficiency ?",What are the signs of this rare condition that affects how my body uses fatty acids?,0.0
+ret-063,mq-0003805-1,What are the symptoms of Marie Unna congenital hypotrichosis ?,What are the signs of being born with super thin or no hair?,0.0
+ret-064,mq-0001397-2,What are the symptoms of Cockayne syndrome type II ?,What are the signs of this rare condition that makes kids super sensitive to light and causes them to have developmental delays and be really short?,0.0
+ret-065,mq-0001784-3,What causes Dentatorubral-pallidoluysian atrophy ?,"What makes people get a rare brain disorder that makes their hands and feet stiff, and they can't walk or move properly?",0.0
+ret-066,mq-0004947-4,What are the treatments for Polycythemia vera ?,What are the ways to treat this rare blood disorder that makes my blood get too thick and can cause strokes and other serious problems?,0.0
+ret-067,mq-0000721-1,What is Netherton syndrome ?,What's this weird skin condition called Netherton syndrome all about?,0.25
+ret-068,mq-0004786-1,What are the symptoms of Pelizaeus-Merzbacher-like disease ?,What are the signs of this rare brain disorder that's similar to Pelizaeus-Merzbacher-like disease?,0.364
+ret-069,mq-0000372-4,Is Feingold syndrome inherited ?,Is this weird food sensitivity thing passed down from parents to kids?,0.0
+ret-070,mq-0000054-1,What is Andersen-Tawil syndrome ?,What's this weird condition called Andersen-Tawil syndrome that I keep reading about?,0.333
+ret-071,mq-0000108-2,What are the symptoms of Acute alcohol sensitivity ?,What are the signs of getting sick from drinking too much booze suddenly?,0.0
+ret-072,mq-0000112-3,What are the genetic changes related to Beare-Stevenson cutis gyrata syndrome ?,What are the weird changes in my DNA that cause that weird skin condition called Beare-Stevenson cutis gyrata syndrome?,0.429
+ret-073,mq-0000964-2,How many people are affected by Swyer syndrome ?,How many people are actually dealing with this rare genetic disorder that affects their lungs and airways?,0.154
+ret-074,mq-0001483-2,What are the symptoms of Congenital bilateral absence of the vas deferens ?,What are the signs of being born without tubes that carry sperm out of the body?,0.0
+ret-075,mq-0000032-6,"What is Diabetes, Heart Disease, and Stroke ?","What's the deal with high blood sugar, clogged arteries, and brain attacks?",0.0
+ret-076,mq-0000875-5,What are the treatments for rheumatoid arthritis ?,What are the cures for swollen and sore joints that make it hard to move around?,0.0
+ret-077,mq-0003909-2,What are the symptoms of Menetrier disease ?,What are the signs of this super rare gut condition that makes me feel like I'm constantly getting sick and losing weight?,0.0
+ret-078,mq-0000003_3-5,What are the treatments for Kaposi Sarcoma ?,What are the cures for that weird skin cancer that's linked to AIDS?,0.0
+ret-079,mq-0002371-3,What causes Fibromuscular dysplasia ?,What makes my blood vessels go haywire and cause weird narrowing and bulging?,0.0
+ret-080,mq-0003159-1,What are the symptoms of Immune dysfunction with T-cell inactivation due to calcium entry defect 1 ?,What are the signs of a weakened immune system that can't fight off infections because of a problem with calcium getting into the cells that help fight germs?,0.13
+ret-081,mq-0003799-4,Is Marden-Walker syndrome inherited ?,Is this rare genetic condition something that you can get from your parents or is it just something that happens randomly?,0.0
+ret-082,mq-0004836-1,What are the symptoms of Pfeiffer Mayer syndrome ?,What are the signs of this rare condition that affects the eyes and makes it hard to see clearly?,0.0
+ret-083,mq-0000021_2-3,What is the outlook for Testicular Cancer ?,What's the prognosis for testicular cancer?,0.4
+ret-084,mq-0000637-4,Is medium-chain acyl-CoA dehydrogenase deficiency inherited ?,Is the thing that's wrong with some kids where their bodies can't break down certain fats inherited?,0.056
+ret-085,mq-0000606-2,How many people are affected by Lowe syndrome ?,How many people are actually dealing with this rare genetic disorder that affects the brain and eyes?,0.154
+ret-086,mq-0001031-5,What are the treatments for Weill-Marchesani syndrome ?,What are the ways to fix or manage Weill-Marchesani syndrome?,0.429
+ret-087,mq-0000097-9,What are the treatments for Diverticular Disease ?,What are the cures for gut pouch problems?,0.0
+ret-088,mq-0003027-2,What are the symptoms of Hypertrichosis lanuginosa congenita ?,What are the signs of being born with super thick and fluffy hair all over my body?,0.0
+ret-089,mq-0000049-20,What are the treatments for Osteoarthritis ?,What are the ways to fix or manage joint wear and tear?,0.0
+ret-090,mq-0001057-2,How many people are affected by X-linked juvenile retinoschisis ?,How many people are actually dealing with this weird eye problem that seems to run in families?,0.133
+ret-091,mq-0006343-1,What are the symptoms of Verloes Bourguignon syndrome ?,What are the signs of this rare genetic disorder that can cause birth defects and developmental delays?,0.0
+ret-092,mq-0003613-2,What are the symptoms of Limbic encephalitis ?,"What are the signs of a brain infection that affects my memory, emotions, and behavior?",0.0
+ret-093,mq-0002253-2,What are the symptoms of Familial HDL deficiency ?,What are the signs of having really low good cholesterol levels that run in my family?,0.0
+ret-094,mq-0000544-2,How many people are affected by junctional epidermolysis bullosa ?,How many people get this super rare skin condition where even the slightest touch makes blisters form?,0.111
+ret-095,mq-0000320-2,How many people are affected by epidermolysis bullosa simplex ?,How many people get this weird skin condition where even the slightest touch makes blisters form?,0.118
+ret-096,mq-0000898-3,What are the genetic changes related to sepiapterin reductase deficiency ?,What are the changes in my genes that are linked to this rare condition where my body can't make a certain important enzyme?,0.059
+ret-097,mq-0003909-3,What causes Menetrier disease ?,What makes Menetrier's disease happen?,0.333
+ret-098,mq-0000246-5,What are the treatments for Cowden syndrome ?,What are the cures for this rare skin and tumor condition that makes me super worried about my family history?,0.0
+ret-099,mq-0000522-4,Is infantile-onset spinocerebellar ataxia inherited ?,Is baby-onset coordination and balance problems passed down from parents?,0.083
+ret-100,mq-0001549-2,What are the symptoms of Congenital primary aphakia ?,What are the signs of being born without a lens in your eye?,0.0
+ret-101,mq-0000121-3,What are the genetic changes related to beta-mannosidosis ?,What are the changes in my genes that are linked to this rare disease that affects how my body breaks down sugars?,0.071
+ret-102,mq-0000022-2,How many people are affected by adiposis dolorosa ?,How many people are affected by love handles?,0.429
+ret-103,mq-0000001_3-5,What is the outlook for Chronic Lymphocytic Leukemia ?,What's the prognosis for this type of blood cancer?,0.0
+ret-104,mq-0000021-7,What are the treatments for Bronchitis ?,What are the ways to get rid of a bad cough and chest infection that's making me feel really sick?,0.0
+ret-105,mq-0003000-1,What is Hyperkalemic periodic paralysis ?,"What's this weird condition called ""Hyperkalemic periodic paralysis"" that makes people's muscles go haywire and stop working for a bit?",0.2
+ret-106,mq-0000565-4,Is Knobloch syndrome inherited ?,Is this eye condition that makes people go blind or have really bad vision passed down from parents to kids?,0.0
+ret-107,mq-0002550-3,Is Gilbert syndrome inherited ?,Is Gilbert's disease something you get from your parents?,0.125
+ret-108,mq-0000910-3,What are the genetic changes related to sick sinus syndrome ?,What are the changes in my genes that can cause my heart to have trouble keeping a normal beat?,0.077
+ret-109,mq-0004956-1,What is Polymicrogyria ?,What's this thing called Polymicrogyria that doctors are talking about?,0.167
+ret-110,mq-0003421-1,What are the symptoms of Kowarski syndrome ?,What are the signs of this rare condition that makes it hard for my body to get rid of excess hormones?,0.0
+ret-111,mq-0002383-1,What are the symptoms of Fingerprint body myopathy ?,What are the signs of muscle weakness disease that affects the way you move?,0.0
+ret-112,mq-0006133-1,What is Townes-Brocks syndrome ?,What's this weird condition called Townes-Brocks syndrome that makes people born with some pretty serious physical problems?,0.214
+ret-113,mq-0000071-1,What is arrhythmogenic right ventricular cardiomyopathy ?,"What's this weird heart condition called ""arrhythmogenic right ventricular cardiomyopathy"" all about?",0.4
+ret-114,mq-0000059-11,What causes Psoriasis ?,What makes my skin get all red and scaly like crazy?,0.0
+ret-115,mq-0000042-2,What are the symptoms of Achondrogenesis ?,What are the signs of this super rare bone growth disorder that makes people's bones really short and fragile?,0.0
+ret-116,mq-0000403-1,What is genitopatellar syndrome ?,What's this weird condition called genitopatellar syndrome all about?,0.286
+ret-117,mq-0000001-27,What are the treatments for Age-related Macular Degeneration ?,What are the cures for getting old and losing my central vision?,0.0
+ret-118,mq-0000972-5,What are the treatments for Tay-Sachs disease ?,What are the cures for this super rare genetic disorder that's basically a death sentence for babies?,0.0
+ret-119,mq-0000367-2,How many people are affected by familial restrictive cardiomyopathy ?,How many people are actually dealing with a heart condition that runs in their family and makes it hard for their heart to pump blood properly?,0.118
+ret-120,mq-0002971-2,What are the symptoms of Hydrops fetalis ?,What are the signs of fluid buildup in the womb that can harm my baby during pregnancy?,0.0
+ret-121,mq-0000475-1,"What are the symptoms of Arthrogryposis, distal, type 2E ?","What are the signs of a condition that causes stiff and curved fingers and toes, and makes it hard to move them?",0.0
+ret-122,mq-0004259-3,What causes MYH7-related scapuloperoneal myopathy ?,"What makes my shoulders and legs weak and stiff, and what's causing this weird muscle problem that's affecting my whole body?",0.0
+ret-123,mq-0000070-1,What are the symptoms of Acrocephalopolydactylous dysplasia ?,"What are the signs of a rare condition that causes extra fingers and toes, and also affects the shape of my head and face?",0.0
+ret-124,mq-0000544-1,What is junctional epidermolysis bullosa ?,"What's this weird skin condition called ""junctional epidermolysis bullosa"" that makes people's skin super fragile and blister easily?",0.214
+ret-125,mq-0005131-2,What are the treatments for Pseudoangiomatous stromal hyperplasia ?,What are the cures for abnormal blood vessel growth in the breast tissue?,0.0
+ret-126,mq-0006443-1,What is Wildervanck syndrome ?,What's this thing called Wildervanck syndrome that I keep reading about? Is it some kind of rare condition that affects the way your neck and shoulders move?,0.133
+ret-127,mq-0001053-3,"What are the genetic changes related to X-linked immunodeficiency with magnesium defect, Epstein-Barr virus infection, and neoplasia ?","What are the changes in my genes that can cause a super weak immune system, low magnesium levels, and an increased risk of cancer if I get infected with a certain virus that's common in kids?",0.1
+ret-128,mq-0004667-3,What are the treatments for Pachydermoperiostosis ?,What are the cures for this weird bone and skin condition that makes people's faces and bodies all lumpy and swollen?,0.0
+ret-129,mq-0001040-3,What are the genetic changes related to Wolf-Hirschhorn syndrome ?,What are the weird changes in my DNA that cause Wolf-Hirschhorn syndrome?,0.444
+ret-130,mq-0000037_2-1,What is Rectal Cancer ?,"What's this thing called ""Rectal Cancer"" that's going around?",0.286
+ret-131,mq-0000489-3,What are the genetic changes related to Huntington disease ?,What are the weird changes in my genes that cause Huntington's disease?,0.333
+ret-132,mq-0003911-1,What is Meningioma ?,What's this weird brain tumor thing called Meningioma all about?,0.125
+ret-133,mq-0000219-9,How to prevent What I need to know about Erectile Dysfunction ?,How can I stop myself from having trouble getting it up?,0.0
+ret-134,mq-0002852-1,What is Hereditary sensory and autonomic neuropathy type V ?,What's the deal with this weird condition where some people are born with a problem that makes their nerves and autonomic system (whatever that means) not work right?,0.048
+ret-135,mq-0005877-4,How to diagnose Stargardt disease ?,What are the signs that a doctor would look for to figure out if someone has this weird inherited eye problem that makes it hard to see in the dark?,0.0
+ret-136,mq-0000490-4,Is Huntington disease-like syndrome inherited ?,Is this weird brain disorder that makes people act really strange and get worse over time something that you can get from your parents?,0.0
+ret-137,mq-0001898-5,What are the treatments for Dominant dystrophic epidermolysis bullosa ?,What are the cures for a super common skin condition where even the slightest touch makes blisters and wounds appear?,0.0
+ret-138,mq-0000034_1-5,What is the outlook for Penile Cancer ?,What's the prognosis for a guy who gets penile cancer?,0.286
+ret-139,mq-0000588-1,What is Leber hereditary optic neuropathy ?,What's this weird eye thing called Leber hereditary optic neuropathy that some people get from their family?,0.333
+ret-140,mq-0000076-4,Is asphyxiating thoracic dystrophy inherited ?,Is the rare lung growth disorder that makes it hard to breathe passed down from parents to kids?,0.0
+ret-141,mq-0000874-1,What is Rett syndrome ?,What's this weird condition called Rett syndrome that makes kids have trouble moving and talking?,0.182
+ret-142,mq-0005507-1,What is Schwartz Jampel syndrome type 1 ?,What's this weird condition called Schwartz Jampel syndrome type 1 that makes people's muscles get all stiff and their joints get super tight?,0.278
+ret-143,mq-0002442-5,How to diagnose Frontal fibrosing alopecia ?,What are the signs that I should look out for to figure out if I'm losing hair on the top of my head because of this thing called Frontal fibrosing alopecia?,0.188
+ret-144,mq-0003910-3,What causes Mnire's disease ?,What makes people get this weird ear thing called Mnire's disease?,0.273
+ret-145,mq-0006214-1,What is Trisomy 17 mosaicism ?,What's the deal with having an extra copy of chromosome 17 in some of my cells?,0.1
+ret-146,mq-0000024_3-8,what research (or clinical trials) is being done for Lip and Oral Cavity Cancer ?,What's being studied to help people with mouth and tongue cancer?,0.133
+ret-147,mq-0000480-1,What is hidradenitis suppurativa ?,What's this weird skin infection called that makes people's armpits and groin area super painful and swollen?,0.0
+ret-148,mq-0002560-2,What are the symptoms of Glanzmann thrombasthenia ?,What are the signs of this rare bleeding disorder that makes it hard for blood to clot properly?,0.0
+ret-149,mq-0005330-1,What is Retinal vasculopathy with cerebral leukodystrophy ?,What's the deal with this weird combo of eye blood vessel problems and brain damage thingy?,0.0
+ret-150,mq-0001838-2,What are the symptoms of Dicarboxylic aminoaciduria ?,What are the signs of having too many weird amino acids in my pee?,0.0
+ret-151,mq-0002561-1,What is Glass-Chapman-Hockley syndrome ?,What's this weird condition called Glass-Chapman-Hockley syndrome all about?,0.444
+ret-152,mq-0000361-2,How many people are affected by familial Mediterranean fever ?,How many people are actually dealing with this weird inherited condition that makes their bodies go haywire and cause all these crazy symptoms?,0.105
+ret-153,mq-0004346-1,What is Nephropathic cystinosis ?,"What's this weird kidney condition called ""Cystinosis"" all about?",0.125
+ret-154,mq-0000796-5,What are the treatments for phosphoribosylpyrophosphate synthetase superactivity ?,What are the treatments for a condition where my body makes too many building blocks for DNA and RNA?,0.071
+ret-155,mq-0000523-2,How many people are affected by inherited thyroxine-binding globulin deficiency ?,How many people are affected by a weird blood condition that makes them not make enough thyroid hormone?,0.188
+ret-156,mq-0001007-5,What are the treatments for ulcerative colitis ?,What are the ways to make the gut inflammation and diarrhea caused by colitis go away?,0.091
+ret-157,mq-0000542-3,What are the genetic changes related to Jervell and Lange-Nielsen syndrome ?,What are the weird changes in my DNA that cause Jervell and Lange-Nielsen syndrome?,0.5
+ret-158,mq-0005175-2,What are the symptoms of Pulmonary alveolar microlithiasis ?,What are the signs of tiny stones in the air sacs of the lungs?,0.0
+ret-159,mq-0002399-1,What is Focal dermal hypoplasia ?,What's this weird skin condition called Focal dermal hypoplasia all about?,0.333
+ret-160,mq-0000195-1,What is Coffin-Lowry syndrome ?,What's this weird condition called Coffin-Lowry syndrome all about?,0.375
+ret-161,mq-0006403-1,What is WaterhouseFriderichsen syndrome ?,What's this weird condition called Waterhouse-Friderichsen syndrome that I keep reading about? Is it some kind of super rare blood disorder or something?,0.062
+ret-162,mq-0006550-1,What are the symptoms of Zunich neuroectodermal syndrome ?,"What are the signs of this rare brain and spine condition that can cause problems with movement, balance, and even breathing?",0.0
+ret-163,mq-0001034-2,How many people are affected by Weyers acrofacial dysostosis ?,How many people are actually dealing with this weird facial growth thing?,0.167
+ret-164,mq-0001570-1,What are the symptoms of Conotruncal heart malformations ?,What are the signs of a heart defect that happens when the main blood vessels don't form properly?,0.067
+ret-165,mq-0000838-4,How to diagnose Branchiooculofacial syndrome ?,What are the signs and symptoms that doctors look for to figure out if someone has this rare facial development disorder that affects the eyes and face?,0.0
+ret-166,mq-0006555-3,How to diagnose 15q13.3 microdeletion syndrome ?,How do I figure out if I or my kid has a rare genetic condition where a tiny piece of chromosome 15 is missing?,0.0
+ret-167,mq-0001023-3,What are the genetic changes related to Wagner syndrome ?,What are the changes in my DNA that are linked to this rare eye condition called Wagner syndrome?,0.273
+ret-168,mq-0000812-2,How many people are affected by potassium-aggravated myotonia ?,How many people get muscle stiffness or spasms because of too much potassium in their system?,0.214
+ret-169,mq-0000998-5,What are the treatments for Troyer syndrome ?,What are the cures for this rare muscle weakness condition that affects some people?,0.0
+ret-170,mq-0003610-1,"What is Limb-girdle muscular dystrophy, type 2C ?",What's this weird muscle condition called that makes people's arms and legs get weaker and stiffer over time?,0.0
+ret-171,mq-0003325-4,What are the treatments for Juvenile myoclonic epilepsy ?,What are the ways to get rid of seizures and control the condition when you're a kid?,0.0
+ret-172,mq-0005492-2,What are the symptoms of Schindler disease type 1 ?,What are the signs of this rare genetic disorder that makes it hard for kids to grow and develop normally?,0.0
+ret-173,mq-0000024_8-8,what research (or clinical trials) is being done for Salivary Gland Cancer ?,What studies are going on to help people with mouth gland cancer?,0.154
+ret-174,mq-0004295-2,What are the treatments for Myxopapillary ependymoma ?,What are the treatments for that weird brain tumor thing that's got me super worried?,0.091
+ret-175,mq-0000054-3,What are the genetic changes related to Andersen-Tawil syndrome ?,What are the weird changes in my DNA that cause Andersen-Tawil syndrome?,0.444
+ret-176,mq-0005067-2,What are the symptoms of Primrose syndrome ?,What are the signs of this weird skin condition that's making people look all scaly and gross?,0.0
+ret-177,mq-0004403-1,What are the symptoms of Neutropenia lethal congenital with eosinophilia ?,What are the signs of a super rare blood disorder that's present from birth and makes it hard for my body to fight off infections?,0.0
+ret-178,mq-0000827-5,What are the treatments for progressive external ophthalmoplegia ?,What are the treatments for eye muscle weakness that gets worse over time?,0.091
+ret-179,mq-0000145-7,What to do for Goodpasture Syndrome ?,What can I do to help someone with a rare condition that causes their blood vessels to suddenly start leaking and can be super serious if not treated right away?,0.0
+ret-180,mq-0006402-1,What is Warthin tumor ?,"What's this weird growth in my neck that my doc is calling a ""Warthin tumor""?",0.25
+ret-181,mq-0000564-1,What is Autosomal dominant nocturnal frontal lobe epilepsy ?,What's this weird condition called where you get seizures at night and it's passed down from your parents?,0.0
+ret-182,mq-0004259-4,What are the treatments for MYH7-related scapuloperoneal myopathy ?,"What are the treatments for a muscle condition that affects the muscles in my shoulders and down my arms, and also causes weakness in my neck and back?",0.059
+ret-183,mq-0005514-3,What are the treatments for Sclerosing mesenteritis ?,What are the cures for a condition that causes my gut to shrink and harden like a rock?,0.0
+ret-184,mq-0000685-5,"What are the treatments for multicentric osteolysis, nodulosis, and arthropathy ?","What are the cures for bone dissolving, lump forming, and joint pain all over my body?",0.0
+ret-185,mq-0001011-3,What are the treatments for Catecholaminergic polymorphic ventricular tachycardia ?,What are the ways to stop or fix a super-fast and irregular heartbeat that can be really bad if it keeps happening?,0.0
+ret-186,mq-0003522-2,What are the symptoms of Ledderhose disease ?,What are the signs of this weird skin condition that makes bumps and nodules appear on the legs?,0.0
+ret-187,mq-0000082-4,Is atelosteogenesis type 2 inherited ?,Is this rare bone growth disorder something you're born with or do you get it from your parents?,0.0
+ret-188,mq-0000784-3,What are the genetic changes related to peroxisomal acyl-CoA oxidase deficiency ?,What are the changes in my genes that can cause problems with breaking down fatty acids in my cells?,0.062
+ret-189,mq-0000135-9,What to do for Acquired Cystic Kidney Disease ?,What can I do to help my kidneys if I've developed abnormal fluid-filled sacs on them?,0.0
+ret-190,mq-0004590-1,What are the symptoms of Orofaciodigital syndrome 3 ?,"What are the signs of a rare condition that affects the face, mouth, and fingers?",0.0
+ret-191,mq-0000804-5,What are the treatments for polycystic kidney disease ?,What are the cures for these big cysts on my kidneys that are making me pee all the time and causing me so much discomfort?,0.0
+ret-192,mq-0000032-14,"What to do for Diabetes, Heart Disease, and Stroke ?","What can I do to prevent or manage my risk of getting sick with high blood sugar, clogged arteries, and a heart attack or mini-stroke?",0.125
+ret-193,mq-0002804-1,What are the symptoms of Hepatic venoocclusive disease with immunodeficiency ?,What are the signs of liver damage that happens when you have a weakened immune system?,0.0
+ret-194,mq-0001025-4,How to diagnose Celiac artery compression syndrome ?,"What are the signs that I might have a condition where my main artery is being squished by surrounding muscles or bones, and how do doctors figure out if I have it?",0.056
+ret-195,mq-0000035_1-8,what research (or clinical trials) is being done for Pituitary Tumors ?,What's going on with research on those weird growths on the pituitary gland?,0.167
+ret-196,mq-0005356-1,What is Rhabdoid tumor ?,"What's this weird ""rhabdoid"" thing I keep hearing about - is it some kind of super rare and scary childhood cancer?",0.077
+ret-197,mq-0004371-1,What is Neurofibroma ?,What's this weird growth thing called Neurofibroma that's supposed to be benign?,0.125
+ret-198,mq-0000930-3,What are the genetic changes related to spastic paraplegia type 4 ?,"What are the changes in my DNA that are linked to a condition that makes my legs stiff and weak, and makes it hard to walk?",0.062
+ret-199,mq-0000787-3,What are the genetic changes related to persistent Mllerian duct syndrome ?,What are the changes in my genes that are linked to this weird condition where some guys' bodies don't develop properly?,0.056
+ret-200,mq-0003706-2,What are the symptoms of Lymphocytic vasculitis ?,What are the signs of a blood vessel inflammation that's caused by an overactive immune system?,0.0

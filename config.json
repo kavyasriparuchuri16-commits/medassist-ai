@@ -1,0 +1,17 @@
+{
+  "settings": {
+    "top_k": 8,
+    "abstain_threshold": 0.565,
+    "ground_sentence_threshold": 0.4,
+    "ground_min_fraction": 0.6,
+    "trusted_boost": 0.05,
+    "max_words": 250,
+    "seed": 42
+  },
+  "models": {
+    "generator": "llama3:8b",
+    "guard": "llama-guard3:8b",
+    "embedder": "sentence-transformers/all-MiniLM-L6-v2"
+  },
+  "tuned_on": "40 iCliniq tuning questions"
+}
